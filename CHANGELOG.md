@@ -8,7 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [1.0.0] - 2025-11-21
 
 ### Added
-- Initial release of `Polly.Contrib.Caching.HybridCache`
+- Initial release of `PollyExtensions.HybridCache`
 - Support for typed resilience pipelines (`ResiliencePipelineBuilder<TResult>`)
 - Integration with Microsoft.Extensions.Caching.Hybrid (NET 9+)
 - Configurable TTL (Time-To-Live) for cached entries

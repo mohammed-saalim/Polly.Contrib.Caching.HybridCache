@@ -7,15 +7,15 @@
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
     
     <!-- NuGet Package Metadata -->
-    <PackageId>Polly.Contrib.Caching.HybridCache</PackageId>
+    <PackageId>PollyExtensions.HybridCache</PackageId>
     <Version>1.0.0</Version>
     <Authors>Mohammed Saalim</Authors>
-    <Company>Polly Contrib</Company>
+    <Company>Mohammed Saalim</Company>
     <PackageLicenseExpression>BSD-3-Clause</PackageLicenseExpression>
     <PackageProjectUrl>https://github.com/mohammed-saalim/Polly.Contrib.Caching.HybridCache</PackageProjectUrl>
     <RepositoryUrl>https://github.com/mohammed-saalim/Polly.Contrib.Caching.HybridCache.git</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
-    <PackageTags>Polly;Caching;HybridCache;Resilience;Policy;Contrib</PackageTags>
+    <PackageTags>Polly;Caching;HybridCache;Resilience;Policy;Extensions</PackageTags>
     <Description>HybridCache-based caching strategy for Polly resilience pipelines. Provides type-safe caching integration with Microsoft.Extensions.Caching.Hybrid for typed resilience pipelines.</Description>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <PackageReleaseNotes>See CHANGELOG.md for details</PackageReleaseNotes>

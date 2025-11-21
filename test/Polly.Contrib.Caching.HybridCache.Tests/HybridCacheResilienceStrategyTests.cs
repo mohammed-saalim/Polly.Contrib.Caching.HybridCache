@@ -1,7 +1,9 @@
 using Microsoft.Extensions.DependencyInjection;
+using Polly;
+using PollyExtensions.HybridCache;
 using Shouldly;
 
-namespace Polly.Contrib.Caching.HybridCache.Tests;
+namespace PollyExtensions.HybridCache.Tests;
 
 public class HybridCacheResilienceStrategyTests
 {

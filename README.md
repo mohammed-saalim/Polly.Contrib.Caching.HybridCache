@@ -1,14 +1,16 @@
-# Polly.Contrib.Caching.HybridCache
+# PollyExtensions.HybridCache
 
-[![NuGet](https://img.shields.io/nuget/v/Polly.Contrib.Caching.HybridCache.svg)](https://www.nuget.org/packages/Polly.Contrib.Caching.HybridCache/)
+[![NuGet](https://img.shields.io/nuget/v/PollyExtensions.HybridCache.svg)](https://www.nuget.org/packages/PollyExtensions.HybridCache/)
+[![NuGet Downloads](https://img.shields.io/nuget/dt/PollyExtensions.HybridCache.svg)](https://www.nuget.org/packages/PollyExtensions.HybridCache/)
+[![Build Status](https://github.com/mohammed-saalim/Polly.Contrib.Caching.HybridCache/actions/workflows/ci.yml/badge.svg)](https://github.com/mohammed-saalim/Polly.Contrib.Caching.HybridCache/actions)
 [![License](https://img.shields.io/badge/license-BSD--3-blue.svg)](LICENSE)
 
-A community-contributed extension for [Polly](https://github.com/App-vNext/Polly) that provides **HybridCache**-based caching strategies for typed resilience pipelines.
+A community extension for [Polly](https://github.com/App-vNext/Polly) that provides **HybridCache**-based caching strategies for typed resilience pipelines.
 
 ## 📦 Installation
 
 ```bash
-dotnet add package Polly.Contrib.Caching.HybridCache
+dotnet add package PollyExtensions.HybridCache
 ```
 
 ## 🚀 Quick Start
@@ -16,7 +18,7 @@ dotnet add package Polly.Contrib.Caching.HybridCache
 ```csharp
 using Microsoft.Extensions.DependencyInjection;
 using Polly;
-using Polly.Contrib.Caching.HybridCache;
+using PollyExtensions.HybridCache;
 
 // 1. Setup HybridCache (requires .NET 9+)
 var services = new ServiceCollection();

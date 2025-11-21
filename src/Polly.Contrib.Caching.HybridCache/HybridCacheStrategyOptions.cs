@@ -1,7 +1,8 @@
 using System.ComponentModel.DataAnnotations;
 using Microsoft.Extensions.Caching.Hybrid;
+using Polly;
 
-namespace Polly.Contrib.Caching.HybridCache;
+namespace PollyExtensions.HybridCache;
 
 /// <summary>
 /// Options for the HybridCache-based caching strategy for typed resilience pipelines.

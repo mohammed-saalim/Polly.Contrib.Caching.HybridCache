@@ -1,7 +1,7 @@
 using System.Diagnostics.CodeAnalysis;
 using System.Runtime.CompilerServices;
 
-namespace Polly.Contrib.Caching.HybridCache;
+namespace PollyExtensions.HybridCache;
 
 internal static class Guard
 {

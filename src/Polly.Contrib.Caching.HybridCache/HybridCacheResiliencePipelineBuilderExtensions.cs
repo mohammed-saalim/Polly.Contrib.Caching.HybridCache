@@ -1,4 +1,6 @@
-namespace Polly.Contrib.Caching.HybridCache;
+using Polly;
+
+namespace PollyExtensions.HybridCache;
 
 /// <summary>
 /// Extensions for integrating HybridCache with typed <see cref="ResiliencePipelineBuilder{TResult}"/>.

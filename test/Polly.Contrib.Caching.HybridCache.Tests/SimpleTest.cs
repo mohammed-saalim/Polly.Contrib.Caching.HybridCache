@@ -1,4 +1,4 @@
-namespace Polly.Contrib.Caching.HybridCache.Tests;
+namespace PollyExtensions.HybridCache.Tests;
 
 public class SimpleTest
 {

@@ -1,6 +1,7 @@
 using Microsoft.Extensions.Caching.Hybrid;
+using Polly;
 
-namespace Polly.Contrib.Caching.HybridCache;
+namespace PollyExtensions.HybridCache;
 
 internal sealed class HybridCacheResilienceStrategy<TResult> : ResilienceStrategy<TResult>
 {
